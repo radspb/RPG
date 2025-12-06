@@ -1,0 +1,72 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "Лёгкий утренний новичок",
+      "xp_min": 0,
+      "xp_max": 299
+    },
+    {
+      "id": 2,
+      "name": "Классный исследователь",
+      "xp_min": 300,
+      "xp_max": 599
+    },
+    {
+      "id": 3,
+      "name": "Домашний герой",
+      "xp_min": 600,
+      "xp_max": 999
+    }
+  ],
+  "badges": [
+    {
+      "id": "homework_master",
+      "title": "Homework Master"
+    },
+    {
+      "id": "streak_hero",
+      "title": "Streak Hero"
+    },
+    {
+      "id": "control_warrior",
+      "title": "Control Warrior"
+    },
+    {
+      "id": "day_victory",
+      "title": "Day Victory"
+    },
+    {
+      "id": "quick_start",
+      "title": "Quick Start"
+    },
+    {
+      "id": "study_researcher",
+      "title": "Study Researcher"
+    },
+    {
+      "id": "patient",
+      "title": "Patient"
+    },
+    {
+      "id": "memory_master",
+      "title": "Memory Master"
+    },
+    {
+      "id": "balance",
+      "title": "Balance"
+    },
+    {
+      "id": "project_hero",
+      "title": "Project Hero"
+    },
+    {
+      "id": "exam_warrior",
+      "title": "Exam Warrior"
+    },
+    {
+      "id": "season_legend",
+      "title": "Season Legend"
+    }
+  ]
+}
